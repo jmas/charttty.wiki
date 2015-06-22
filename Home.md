@@ -18,5 +18,4 @@ You can add one or more `fieldName=value` pairs separated by `&`.
 
 # Table of contents
 
-
-
+[Sending data from device](https://github.com/jmas/charttty/wiki/Sending-data-from-device)
