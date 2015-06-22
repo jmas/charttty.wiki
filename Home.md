@@ -12,7 +12,7 @@ Where:
 
 `fieldName` is name of field for identity what data we get.
 
-value is integer or float number, value of `fieldName`.
+`value` is integer or float number, value of `fieldName`.
 
 You can add one or more `fieldName=value` pairs separated by `&`.
 
