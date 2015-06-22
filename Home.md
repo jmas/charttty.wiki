@@ -4,7 +4,7 @@ For start wokring you need to send some data. Use follow URL to send data by HTT
 
 **URL**
 
-`http://charttty.org:3000/d/**<APIKey>**?**fieldName**=**value**&field2Name=value2`
+`http://charttty.org:3000/d/<APIKey>?fieldName=value&field2Name=value2`
 
 Where:
 
