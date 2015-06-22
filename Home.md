@@ -1,3 +1,7 @@
+# What is it?
+
+Charttty is web-service for presenting your dynamic data into pretty charts. You can send data like temperature, day light, humidity and Charttty can make pretty dynamic chart for it.
+
 # Quick Start
 
 For start wokring you need to send some data. Use follow URL to send data by HTTP GET request.
