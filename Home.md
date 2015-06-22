@@ -20,7 +20,7 @@ Where:
 
 You can add one or more `fieldName=value` pairs separated by `&`.
 
-# Installation
+# Installation (for project developers)
 
 You need installed `npm`, `node`, `mongod`. Then you can checkout this repository and do `npm i` inside project folder. Then you need to copy and rename `config.sample.json` to `config.json` in folders `<project folder>/` and `<project folder>/public/`. Then you need to edit both config files with your settings. Finally you can run application by `node bin/www`. Open `http://localhost:3000` and enjoy.
 
