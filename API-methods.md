@@ -15,6 +15,8 @@ Response:
 ]
 ```
 
+--------
+
 ### GET /d/:apiKey?name=value&name2=value2
 
 Insert new data. You can set one or more `name=value` pairs separated by `&`.
