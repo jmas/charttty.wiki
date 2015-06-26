@@ -1,4 +1,4 @@
-# GET /d/:apiKey/data/:last?
+### GET /d/:apiKey/data/:last?
 
 Get list of data.
 
@@ -15,7 +15,7 @@ Response:
 ]
 ```
 
-# GET /d/:apiKey?name=value&name2=value2
+### GET /d/:apiKey?name=value&name2=value2
 
 Insert new data. You can set one or more `name=value` pairs separated by `&`.
 
