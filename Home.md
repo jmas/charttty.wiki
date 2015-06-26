@@ -35,5 +35,5 @@ You need installed `npm`, `node`, `mongod`. Then you can checkout this repositor
 
 # Other stuff
 
-[Sending data from device](https://github.com/jmas/charttty/wiki/Sending-data-from-device)
-[API methods](https://github.com/jmas/charttty/wiki/API-methods)
+- [Sending data from device](https://github.com/jmas/charttty/wiki/Sending-data-from-device)
+- [API methods](https://github.com/jmas/charttty/wiki/API-methods)
