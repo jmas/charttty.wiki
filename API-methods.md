@@ -8,7 +8,10 @@ Get list of data.
 Response:
 ```
 [
-{"_id":"558acd6e3c6391767bb2ad3b","heap":32792,"date":1435145518000,"dateUnixtime":1435159918555},{"_id":"558acd643c6391767bb2ad3a","heap":32792,"date":1435145508000,"dateUnixtime":1435159908106},{"_id":"558acd593c6391767bb2ad39","heap":32800,"date":1435145497000,"dateUnixtime":1435159897745},{"_id":"558acd023c6391767bb2ad38","heap":32792,"date":1435145410000,"dateUnixtime":1435159810217}
+{"_id":"558acd6e3c6391767bb2ad3b","heap":32792,"date":1435145518000,"dateUnixtime":1435159918555},
+{"_id":"558acd643c6391767bb2ad3a","heap":32792,"date":1435145508000,"dateUnixtime":1435159908106},
+{"_id":"558acd593c6391767bb2ad39","heap":32800,"date":1435145497000,"dateUnixtime":1435159897745},
+{"_id":"558acd023c6391767bb2ad38","heap":32792,"date":1435145410000,"dateUnixtime":1435159810217}
 ]
 ```
 
