@@ -2,8 +2,8 @@
 
 Get list of data.
 
-`:apiKy` - your Private API Key (you can get it in on your Profile page)
-`:last` - optional parameter. Unix timestamp. Set it to get data from that date.
+- `:apiKy` - your Private API Key (you can get it in on your Profile page)
+- `:last` - optional parameter. Unix timestamp. Set it to get data from that date.
 
 Response:
 ```
@@ -21,7 +21,7 @@ Response:
 
 Insert new data. You can set one or more `name=value` pairs separated by `&`.
 
-`:apiKy` - your Private API Key (you can get it in on your Profile page)
+- `:apiKy` - your Private API Key (you can get it in on your Profile page)
 
 Response:
 ```
